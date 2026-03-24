@@ -21,7 +21,7 @@ function Home() {
     type
   });
 
-  const pinned = useSelector((state) => state.favorites?.favorites || []);
+  //const pinned = useSelector((state) => state.favorites?.favorites || []);
 
   const cardCount = data?.data?.length || 0;
 
